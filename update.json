@@ -1,6 +1,6 @@
 {
-    "version": "4.1.14",
-    "url": "https://github.com/nicotin66/YolMaliyetHesaplariGuncelleme/releases/download/v4.1.14/YolMaliyet_Setup.exe",
-    "notes": "0",
+    "version": "4.1.15",
+    "url": "https://github.com/nicotin66/YolMaliyetHesaplariGuncelleme/releases/download/v4.1.15/YolMaliyet_Setup.exe",
+    "notes": "Birim fiyat guncelleme renk gostergeleri iyilestirildi (yukselis kirmizi, dusus yesil).",
     "mandatory": false
 }
